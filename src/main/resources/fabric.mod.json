@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "autobuilder",
+  "version": "${version}",
+  "name": "AutoBuilder",
+  "description": "Bot di chuyen va xay schematic (.schem) kieu Baritone don gian.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.autobuilder.AutoBuilder"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
